@@ -7,6 +7,13 @@ project family (2020–2021): pressure and flow sensing, pump actuation,
 and closed-loop feedback control over I2C. All sketches are preserved
 verbatim; consolidation added documentation only.
 
+Conducted during graduate studies at the Department of Systems
+Engineering and Naval Architecture, National Taiwan Ocean University
+(NTOU) and research assistant tenure at the Material and Chemical
+Research Laboratories (MCL), Industrial Technology Research Institute
+(ITRI).
+
+
 ## Evolution Matrix
 
 | Stage | Source repository | Path | Function |

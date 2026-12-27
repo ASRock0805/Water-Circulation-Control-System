@@ -7,6 +7,13 @@ closed-loop control architecture reverse-engineered from the ten
 archived Arduino sketches. Only behavior present in the source is
 documented; unspecified electrical details are marked accordingly.
 
+Conducted during graduate studies at the Department of Systems
+Engineering and Naval Architecture, National Taiwan Ocean University
+(NTOU) and research assistant tenure at the Material and Chemical
+Research Laboratories (MCL), Industrial Technology Research Institute
+(ITRI).
+
+
 ## 2. Hardware Topology
 
 ```mermaid
