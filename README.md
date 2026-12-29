@@ -1,5 +1,7 @@
 # Water-Circulation-Control-System
 
+![Arduino C++](https://img.shields.io/badge/Arduino-C%2B%2B-0F4C81?style=flat-square&labelColor=24292F) ![Closed-Loop Control](https://img.shields.io/badge/Closed--Loop-Control-0F766E?style=flat-square&labelColor=24292F) ![License MIT](https://img.shields.io/badge/License-MIT-15803D?style=flat-square&labelColor=24292F)
+
 ## Overview
 
 Consolidated archive of a ten-repository Arduino water-circulation
